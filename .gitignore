@@ -63,4 +63,3 @@ cost-codes-data.json
 # Uploaded files (keep directory structure but ignore files)
 /uploads/*
 !/uploads/**/.gitkeep
-config.bat
